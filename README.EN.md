@@ -40,18 +40,6 @@ The project ships with 573 built-in modules and a self-healing AI assistant: des
 
 ---
 
-<p align="center">
-  <a href="https://apinebula.ai/ref/MdtprCNE">
-    <img src="png/APINebula.png" width="100%" alt="APINebula AI Aggregation Platform" />
-  </a>
-</p>
-
-[APINEBULA](https://apinebula.ai/ref/MdtprCNE) is an enterprise-grade AI aggregation platform under Yinhe Video Bureau. It provides stable and cost-effective large model API access services for developers, teams, and enterprise users. The platform aggregates mainstream full-featured models such as Claude, GPT, and Gemini. One interface to access the world's top AI large models, with prices as low as 10% off, supporting enterprise-level high concurrency, formal contracts, corporate payment, and invoicing services. Suitable for AI programming, Agent development, business system integration, and many other scenarios!
-
-Register and fill in the **"RPA"** discount code when recharging to enjoy a 10% discount!
-
----
-
 ## Features
 
 ### Core advantages
